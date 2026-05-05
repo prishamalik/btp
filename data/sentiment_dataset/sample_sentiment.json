@@ -1,0 +1,12 @@
+[
+  {
+    "query": "The movie had beautiful cinematography but the plot was slow and predictable.",
+    "context": "A customer review describing a recent film.",
+    "answer": "negative"
+  },
+  {
+    "query": "I absolutely loved the product. It arrived early and works exactly as advertised.",
+    "context": "A positive review for an online purchase experience.",
+    "answer": "positive"
+  }
+]

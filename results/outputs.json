@@ -1,0 +1,193 @@
+[
+  {
+    "dataset": "qa",
+    "results": [
+      {
+        "model": "No-RAG",
+        "dataset": "qa",
+        "metrics": {
+          "exact_match": 0.0,
+          "f1": 0.0,
+          "rouge1": 0.0,
+          "rouge2": 0.0,
+          "rougeL": 0.0,
+          "hallucination_rate": 1.0,
+          "latency_ms": 680.1633834838867,
+          "average_output_tokens": 2.0,
+          "average_prompt_tokens": 8.5,
+          "average_total_tokens": 10.5
+        }
+      },
+      {
+        "model": "Standard-RAG",
+        "dataset": "qa",
+        "metrics": {
+          "exact_match": 1.0,
+          "f1": 1.0,
+          "rouge1": 1.0,
+          "rouge2": 0.5,
+          "rougeL": 1.0,
+          "hallucination_rate": 0.0,
+          "latency_ms": 232.90157318115234,
+          "average_output_tokens": 1.5,
+          "average_prompt_tokens": 55.5,
+          "average_total_tokens": 57.0
+        }
+      },
+      {
+        "model": "Re-ranking-RAG",
+        "dataset": "qa",
+        "metrics": {
+          "exact_match": 1.0,
+          "f1": 1.0,
+          "rouge1": 1.0,
+          "rouge2": 0.5,
+          "rougeL": 1.0,
+          "hallucination_rate": 0.0,
+          "latency_ms": 266.3990259170532,
+          "average_output_tokens": 1.5,
+          "average_prompt_tokens": 55.5,
+          "average_total_tokens": 57.0
+        }
+      },
+      {
+        "model": "Adaptive-RAG",
+        "dataset": "qa",
+        "metrics": {
+          "exact_match": 1.0,
+          "f1": 1.0,
+          "rouge1": 1.0,
+          "rouge2": 0.5,
+          "rougeL": 1.0,
+          "hallucination_rate": 0.0,
+          "latency_ms": 632.3578357696533,
+          "average_output_tokens": 1.5,
+          "average_prompt_tokens": 74.5,
+          "average_total_tokens": 76.0
+        }
+      }
+    ]
+  },
+  {
+    "dataset": "sentiment",
+    "results": [
+      {
+        "model": "No-RAG",
+        "dataset": "sentiment",
+        "metrics": {
+          "accuracy": 1.0,
+          "rouge1": 1.0,
+          "rougeL": 1.0,
+          "hallucination_rate": 0.5,
+          "latency_ms": 118.93129348754883,
+          "average_output_tokens": 1.0,
+          "average_prompt_tokens": 23.5,
+          "average_total_tokens": 24.5
+        }
+      },
+      {
+        "model": "Standard-RAG",
+        "dataset": "sentiment",
+        "metrics": {
+          "accuracy": 1.0,
+          "rouge1": 1.0,
+          "rougeL": 1.0,
+          "hallucination_rate": 0.5,
+          "latency_ms": 129.45377826690674,
+          "average_output_tokens": 1.0,
+          "average_prompt_tokens": 23.5,
+          "average_total_tokens": 24.5
+        }
+      },
+      {
+        "model": "Re-ranking-RAG",
+        "dataset": "sentiment",
+        "metrics": {
+          "accuracy": 1.0,
+          "rouge1": 1.0,
+          "rougeL": 1.0,
+          "hallucination_rate": 0.5,
+          "latency_ms": 181.17213249206543,
+          "average_output_tokens": 1.0,
+          "average_prompt_tokens": 23.5,
+          "average_total_tokens": 24.5
+        }
+      },
+      {
+        "model": "Adaptive-RAG",
+        "dataset": "sentiment",
+        "metrics": {
+          "accuracy": 1.0,
+          "rouge1": 1.0,
+          "rougeL": 1.0,
+          "hallucination_rate": 0.5,
+          "latency_ms": 361.1079454421997,
+          "average_output_tokens": 1.0,
+          "average_prompt_tokens": 23.5,
+          "average_total_tokens": 24.5
+        }
+      }
+    ]
+  },
+  {
+    "dataset": "summarization",
+    "results": [
+      {
+        "model": "No-RAG",
+        "dataset": "summarization",
+        "metrics": {
+          "rouge1": 0.19642857142857142,
+          "rouge2": 0.0,
+          "rougeL": 0.15476190476190477,
+          "hallucination_rate": 0.5,
+          "latency_ms": 593.3265686035156,
+          "average_output_tokens": 7.0,
+          "average_prompt_tokens": 8.0,
+          "average_total_tokens": 15.0
+        }
+      },
+      {
+        "model": "Standard-RAG",
+        "dataset": "summarization",
+        "metrics": {
+          "rouge1": 0.19642857142857142,
+          "rouge2": 0.0,
+          "rougeL": 0.15476190476190477,
+          "hallucination_rate": 0.5,
+          "latency_ms": 524.9425172805786,
+          "average_output_tokens": 7.0,
+          "average_prompt_tokens": 8.0,
+          "average_total_tokens": 15.0
+        }
+      },
+      {
+        "model": "Re-ranking-RAG",
+        "dataset": "summarization",
+        "metrics": {
+          "rouge1": 0.19642857142857142,
+          "rouge2": 0.0,
+          "rougeL": 0.15476190476190477,
+          "hallucination_rate": 0.5,
+          "latency_ms": 570.035457611084,
+          "average_output_tokens": 7.0,
+          "average_prompt_tokens": 8.0,
+          "average_total_tokens": 15.0
+        }
+      },
+      {
+        "model": "Adaptive-RAG",
+        "dataset": "summarization",
+        "metrics": {
+          "rouge1": 0.19642857142857142,
+          "rouge2": 0.0,
+          "rougeL": 0.15476190476190477,
+          "hallucination_rate": 0.5,
+          "latency_ms": 1261.0739469528198,
+          "average_output_tokens": 7.0,
+          "average_prompt_tokens": 8.0,
+          "average_total_tokens": 15.0
+        }
+      }
+    ]
+  }
+]

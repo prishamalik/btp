@@ -1,0 +1,12 @@
+[
+  {
+    "query": "Summarize the article below.",
+    "context": "The city council approved a new sustainability initiative aimed at reducing carbon emissions over the next decade. Local leaders say the plan includes expanded public transportation, incentives for electric vehicles, and new green building standards for commercial projects.",
+    "answer": "The city council approved a sustainability plan to lower emissions by expanding transit, supporting electric vehicles, and enforcing green building rules."
+  },
+  {
+    "query": "Summarize the article below.",
+    "context": "A major technology company announced a partnership with a leading university to fund research into artificial intelligence and machine learning. The collaboration will include scholarships, shared labs, and internships for students.",
+    "answer": "A tech firm partnered with a university to support AI research through scholarships, labs, and student internships."
+  }
+]

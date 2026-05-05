@@ -1,0 +1,12 @@
+[
+  {
+    "query": "What is the capital of France?",
+    "context": "France is a country in Western Europe. Paris is its capital and largest city, known for the Eiffel Tower.",
+    "answer": "Paris"
+  },
+  {
+    "query": "Who wrote the novel '1984'?",
+    "context": "George Orwell was an English novelist, essayist, and critic. He wrote the dystopian novel 1984.",
+    "answer": "George Orwell"
+  }
+]
