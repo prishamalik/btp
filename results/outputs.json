@@ -11,59 +11,85 @@
           "rouge1": 0.0,
           "rouge2": 0.0,
           "rougeL": 0.0,
-          "hallucination_rate": 1.0,
-          "latency_ms": 680.1633834838867,
-          "average_output_tokens": 2.0,
-          "average_prompt_tokens": 8.5,
-          "average_total_tokens": 10.5
+          "hallucination_rate": 0.5,
+          "latency_ms": 278.31809520721436,
+          "average_output_tokens": 1.8,
+          "average_prompt_tokens": 11.1,
+          "average_total_tokens": 12.9,
+          "filter_rate": 0.0,
+          "avg_docs_used": 0.0
         }
       },
       {
         "model": "Standard-RAG",
         "dataset": "qa",
         "metrics": {
-          "exact_match": 1.0,
-          "f1": 1.0,
-          "rouge1": 1.0,
-          "rouge2": 0.5,
-          "rougeL": 1.0,
-          "hallucination_rate": 0.0,
-          "latency_ms": 232.90157318115234,
-          "average_output_tokens": 1.5,
-          "average_prompt_tokens": 55.5,
-          "average_total_tokens": 57.0
+          "exact_match": 0.7,
+          "f1": 0.7333333333333333,
+          "rouge1": 0.7333333333333333,
+          "rouge2": 0.6,
+          "rougeL": 0.7333333333333333,
+          "hallucination_rate": 0.1,
+          "latency_ms": 312.4472379684448,
+          "average_output_tokens": 2.4,
+          "average_prompt_tokens": 168.1,
+          "average_total_tokens": 170.5,
+          "filter_rate": 0.6666666666666666,
+          "avg_docs_used": 1.0
         }
       },
       {
         "model": "Re-ranking-RAG",
         "dataset": "qa",
         "metrics": {
-          "exact_match": 1.0,
-          "f1": 1.0,
-          "rouge1": 1.0,
-          "rouge2": 0.5,
-          "rougeL": 1.0,
-          "hallucination_rate": 0.0,
-          "latency_ms": 266.3990259170532,
-          "average_output_tokens": 1.5,
-          "average_prompt_tokens": 55.5,
-          "average_total_tokens": 57.0
+          "exact_match": 0.7,
+          "f1": 0.7333333333333333,
+          "rouge1": 0.7333333333333333,
+          "rouge2": 0.6,
+          "rougeL": 0.7333333333333333,
+          "hallucination_rate": 0.1,
+          "latency_ms": 395.14946937561035,
+          "average_output_tokens": 2.4,
+          "average_prompt_tokens": 168.1,
+          "average_total_tokens": 170.5,
+          "filter_rate": 0.6666666666666666,
+          "avg_docs_used": 1.0
         }
       },
       {
         "model": "Adaptive-RAG",
         "dataset": "qa",
         "metrics": {
-          "exact_match": 1.0,
-          "f1": 1.0,
-          "rouge1": 1.0,
+          "exact_match": 0.5,
+          "f1": 0.5333333333333333,
+          "rouge1": 0.5333333333333333,
           "rouge2": 0.5,
-          "rougeL": 1.0,
+          "rougeL": 0.5333333333333333,
+          "hallucination_rate": 0.4,
+          "latency_ms": 1130.1185607910156,
+          "average_output_tokens": 3.1,
+          "average_prompt_tokens": 426.1,
+          "average_total_tokens": 429.2,
+          "filter_rate": 0.3333333333333333,
+          "avg_docs_used": 2.0
+        }
+      },
+      {
+        "model": "Adaptive-SLM-RAG",
+        "dataset": "qa",
+        "metrics": {
+          "exact_match": 0.0,
+          "f1": 0.13333333333333333,
+          "rouge1": 0.13333333333333333,
+          "rouge2": 0.1,
+          "rougeL": 0.13333333333333333,
           "hallucination_rate": 0.0,
-          "latency_ms": 632.3578357696533,
-          "average_output_tokens": 1.5,
-          "average_prompt_tokens": 74.5,
-          "average_total_tokens": 76.0
+          "latency_ms": 718.4744358062744,
+          "average_output_tokens": 4.0,
+          "average_prompt_tokens": 426.1,
+          "average_total_tokens": 430.1,
+          "filter_rate": 0.0,
+          "avg_docs_used": 3.0
         }
       }
     ]
@@ -78,11 +104,13 @@
           "accuracy": 1.0,
           "rouge1": 1.0,
           "rougeL": 1.0,
-          "hallucination_rate": 0.5,
-          "latency_ms": 118.93129348754883,
+          "hallucination_rate": 1.0,
+          "latency_ms": 86.79676055908203,
           "average_output_tokens": 1.0,
-          "average_prompt_tokens": 23.5,
-          "average_total_tokens": 24.5
+          "average_prompt_tokens": 24.6,
+          "average_total_tokens": 25.6,
+          "filter_rate": 0.0,
+          "avg_docs_used": 0.0
         }
       },
       {
@@ -92,11 +120,13 @@
           "accuracy": 1.0,
           "rouge1": 1.0,
           "rougeL": 1.0,
-          "hallucination_rate": 0.5,
-          "latency_ms": 129.45377826690674,
+          "hallucination_rate": 1.0,
+          "latency_ms": 101.12388134002686,
           "average_output_tokens": 1.0,
-          "average_prompt_tokens": 23.5,
-          "average_total_tokens": 24.5
+          "average_prompt_tokens": 24.6,
+          "average_total_tokens": 25.6,
+          "filter_rate": 0.6666666666666666,
+          "avg_docs_used": 1.0
         }
       },
       {
@@ -106,11 +136,13 @@
           "accuracy": 1.0,
           "rouge1": 1.0,
           "rougeL": 1.0,
-          "hallucination_rate": 0.5,
-          "latency_ms": 181.17213249206543,
+          "hallucination_rate": 1.0,
+          "latency_ms": 143.21987628936768,
           "average_output_tokens": 1.0,
-          "average_prompt_tokens": 23.5,
-          "average_total_tokens": 24.5
+          "average_prompt_tokens": 24.6,
+          "average_total_tokens": 25.6,
+          "filter_rate": 0.6666666666666666,
+          "avg_docs_used": 1.0
         }
       },
       {
@@ -120,11 +152,29 @@
           "accuracy": 1.0,
           "rouge1": 1.0,
           "rougeL": 1.0,
-          "hallucination_rate": 0.5,
-          "latency_ms": 361.1079454421997,
+          "hallucination_rate": 1.0,
+          "latency_ms": 363.45911026000977,
           "average_output_tokens": 1.0,
-          "average_prompt_tokens": 23.5,
-          "average_total_tokens": 24.5
+          "average_prompt_tokens": 24.6,
+          "average_total_tokens": 25.6,
+          "filter_rate": 0.6666666666666666,
+          "avg_docs_used": 1.0
+        }
+      },
+      {
+        "model": "Adaptive-SLM-RAG",
+        "dataset": "sentiment",
+        "metrics": {
+          "accuracy": 1.0,
+          "rouge1": 1.0,
+          "rougeL": 1.0,
+          "hallucination_rate": 1.0,
+          "latency_ms": 155.8795928955078,
+          "average_output_tokens": 1.0,
+          "average_prompt_tokens": 24.6,
+          "average_total_tokens": 25.6,
+          "filter_rate": 0.0,
+          "avg_docs_used": 3.0
         }
       }
     ]
@@ -136,56 +186,80 @@
         "model": "No-RAG",
         "dataset": "summarization",
         "metrics": {
-          "rouge1": 0.19642857142857142,
-          "rouge2": 0.0,
-          "rougeL": 0.15476190476190477,
-          "hallucination_rate": 0.5,
-          "latency_ms": 593.3265686035156,
-          "average_output_tokens": 7.0,
-          "average_prompt_tokens": 8.0,
-          "average_total_tokens": 15.0
+          "rouge1": 0.15830290421423426,
+          "rouge2": 0.058890923890923895,
+          "rougeL": 0.13796276815981248,
+          "hallucination_rate": 0.0,
+          "latency_ms": 556.7074060440063,
+          "average_output_tokens": 11.4,
+          "average_prompt_tokens": 56.7,
+          "average_total_tokens": 68.1,
+          "filter_rate": 0.0,
+          "avg_docs_used": 0.0
         }
       },
       {
         "model": "Standard-RAG",
         "dataset": "summarization",
         "metrics": {
-          "rouge1": 0.19642857142857142,
-          "rouge2": 0.0,
-          "rougeL": 0.15476190476190477,
-          "hallucination_rate": 0.5,
-          "latency_ms": 524.9425172805786,
-          "average_output_tokens": 7.0,
-          "average_prompt_tokens": 8.0,
-          "average_total_tokens": 15.0
+          "rouge1": 0.15830290421423426,
+          "rouge2": 0.058890923890923895,
+          "rougeL": 0.13796276815981248,
+          "hallucination_rate": 0.0,
+          "latency_ms": 576.5654802322388,
+          "average_output_tokens": 11.4,
+          "average_prompt_tokens": 56.7,
+          "average_total_tokens": 68.1,
+          "filter_rate": 0.6666666666666666,
+          "avg_docs_used": 1.0
         }
       },
       {
         "model": "Re-ranking-RAG",
         "dataset": "summarization",
         "metrics": {
-          "rouge1": 0.19642857142857142,
-          "rouge2": 0.0,
-          "rougeL": 0.15476190476190477,
-          "hallucination_rate": 0.5,
-          "latency_ms": 570.035457611084,
-          "average_output_tokens": 7.0,
-          "average_prompt_tokens": 8.0,
-          "average_total_tokens": 15.0
+          "rouge1": 0.15830290421423426,
+          "rouge2": 0.058890923890923895,
+          "rougeL": 0.13796276815981248,
+          "hallucination_rate": 0.0,
+          "latency_ms": 682.3991537094116,
+          "average_output_tokens": 11.4,
+          "average_prompt_tokens": 56.7,
+          "average_total_tokens": 68.1,
+          "filter_rate": 0.6666666666666666,
+          "avg_docs_used": 1.0
         }
       },
       {
         "model": "Adaptive-RAG",
         "dataset": "summarization",
         "metrics": {
-          "rouge1": 0.19642857142857142,
-          "rouge2": 0.0,
-          "rougeL": 0.15476190476190477,
-          "hallucination_rate": 0.5,
-          "latency_ms": 1261.0739469528198,
-          "average_output_tokens": 7.0,
-          "average_prompt_tokens": 8.0,
-          "average_total_tokens": 15.0
+          "rouge1": 0.15830290421423426,
+          "rouge2": 0.058890923890923895,
+          "rougeL": 0.13796276815981248,
+          "hallucination_rate": 0.0,
+          "latency_ms": 1533.4524154663086,
+          "average_output_tokens": 11.4,
+          "average_prompt_tokens": 56.7,
+          "average_total_tokens": 68.1,
+          "filter_rate": 0.6666666666666666,
+          "avg_docs_used": 1.0
+        }
+      },
+      {
+        "model": "Adaptive-SLM-RAG",
+        "dataset": "summarization",
+        "metrics": {
+          "rouge1": 0.15830290421423426,
+          "rouge2": 0.058890923890923895,
+          "rougeL": 0.13796276815981248,
+          "hallucination_rate": 0.0,
+          "latency_ms": 708.492374420166,
+          "average_output_tokens": 11.4,
+          "average_prompt_tokens": 56.7,
+          "average_total_tokens": 68.1,
+          "filter_rate": 0.0,
+          "avg_docs_used": 3.0
         }
       }
     ]

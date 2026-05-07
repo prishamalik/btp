@@ -30,6 +30,8 @@ class AdaptiveRAGModel:
         filtered = filtered[:2]  # limit to top 2 docs
         if len(filtered) == 0:
             filtered = retrieved[:2]
+        self.last_docs_used = len(filtered)
+        self.last_filter_rate = (len(retrieved) - self.last_docs_used) / len(retrieved) if retrieved else 0.0
         for doc in filtered:
             logger.info(
                 "[Adaptive-RAG] doc=%s confidence=%.3f retrieval=%.3f semantic=%.3f usefulness=%.3f redundancy=%.3f length_penalty=%.3f",

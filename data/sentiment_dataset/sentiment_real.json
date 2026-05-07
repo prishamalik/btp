@@ -1,0 +1,752 @@
+[
+  {
+    "query": "it 's a charming and often affecting journey . ",
+    "answer": "positive",
+    "context": "it 's a charming and often affecting journey . "
+  },
+  {
+    "query": "unflinchingly bleak and desperate ",
+    "answer": "negative",
+    "context": "unflinchingly bleak and desperate "
+  },
+  {
+    "query": "allows us to hope that nolan is poised to embark a major career as a commercial yet inventive filmmaker . ",
+    "answer": "positive",
+    "context": "allows us to hope that nolan is poised to embark a major career as a commercial yet inventive filmmaker . "
+  },
+  {
+    "query": "the acting , costumes , music , cinematography and sound are all astounding given the production 's austere locales . ",
+    "answer": "positive",
+    "context": "the acting , costumes , music , cinematography and sound are all astounding given the production 's austere locales . "
+  },
+  {
+    "query": "it 's slow -- very , very slow . ",
+    "answer": "negative",
+    "context": "it 's slow -- very , very slow . "
+  },
+  {
+    "query": "although laced with humor and a few fanciful touches , the film is a refreshingly serious look at young women . ",
+    "answer": "positive",
+    "context": "although laced with humor and a few fanciful touches , the film is a refreshingly serious look at young women . "
+  },
+  {
+    "query": "a sometimes tedious film . ",
+    "answer": "negative",
+    "context": "a sometimes tedious film . "
+  },
+  {
+    "query": "or doing last year 's taxes with your ex-wife . ",
+    "answer": "negative",
+    "context": "or doing last year 's taxes with your ex-wife . "
+  },
+  {
+    "query": "you do n't have to know about music to appreciate the film 's easygoing blend of comedy and romance . ",
+    "answer": "positive",
+    "context": "you do n't have to know about music to appreciate the film 's easygoing blend of comedy and romance . "
+  },
+  {
+    "query": "in exactly 89 minutes , most of which passed as slowly as if i 'd been sitting naked on an igloo , formula 51 sank from quirky to jerky to utter turkey . ",
+    "answer": "negative",
+    "context": "in exactly 89 minutes , most of which passed as slowly as if i 'd been sitting naked on an igloo , formula 51 sank from quirky to jerky to utter turkey . "
+  },
+  {
+    "query": "the mesmerizing performances of the leads keep the film grounded and keep the audience riveted . ",
+    "answer": "positive",
+    "context": "the mesmerizing performances of the leads keep the film grounded and keep the audience riveted . "
+  },
+  {
+    "query": "it takes a strange kind of laziness to waste the talents of robert forster , anne meara , eugene levy , and reginald veljohnson all in the same movie . ",
+    "answer": "negative",
+    "context": "it takes a strange kind of laziness to waste the talents of robert forster , anne meara , eugene levy , and reginald veljohnson all in the same movie . "
+  },
+  {
+    "query": "... the film suffers from a lack of humor ( something needed to balance out the violence ) ... ",
+    "answer": "negative",
+    "context": "... the film suffers from a lack of humor ( something needed to balance out the violence ) ... "
+  },
+  {
+    "query": "we root for ( clara and paul ) , even like them , though perhaps it 's an emotion closer to pity . ",
+    "answer": "positive",
+    "context": "we root for ( clara and paul ) , even like them , though perhaps it 's an emotion closer to pity . "
+  },
+  {
+    "query": "even horror fans will most likely not find what they 're seeking with trouble every day ; the movie lacks both thrills and humor . ",
+    "answer": "negative",
+    "context": "even horror fans will most likely not find what they 're seeking with trouble every day ; the movie lacks both thrills and humor . "
+  },
+  {
+    "query": "a gorgeous , high-spirited musical from india that exquisitely blends music , dance , song , and high drama . ",
+    "answer": "positive",
+    "context": "a gorgeous , high-spirited musical from india that exquisitely blends music , dance , song , and high drama . "
+  },
+  {
+    "query": "the emotions are raw and will strike a nerve with anyone who 's ever had family trauma . ",
+    "answer": "positive",
+    "context": "the emotions are raw and will strike a nerve with anyone who 's ever had family trauma . "
+  },
+  {
+    "query": "audrey tatou has a knack for picking roles that magnify her outrageous charm , and in this literate french comedy , she 's as morning-glory exuberant as she was in am\u00e9lie . ",
+    "answer": "positive",
+    "context": "audrey tatou has a knack for picking roles that magnify her outrageous charm , and in this literate french comedy , she 's as morning-glory exuberant as she was in am\u00e9lie . "
+  },
+  {
+    "query": "... the movie is just a plain old monster . ",
+    "answer": "negative",
+    "context": "... the movie is just a plain old monster . "
+  },
+  {
+    "query": "in its best moments , resembles a bad high school production of grease , without benefit of song . ",
+    "answer": "negative",
+    "context": "in its best moments , resembles a bad high school production of grease , without benefit of song . "
+  },
+  {
+    "query": "pumpkin takes an admirable look at the hypocrisy of political correctness , but it does so with such an uneven tone that you never know when humor ends and tragedy begins . ",
+    "answer": "negative",
+    "context": "pumpkin takes an admirable look at the hypocrisy of political correctness , but it does so with such an uneven tone that you never know when humor ends and tragedy begins . "
+  },
+  {
+    "query": "the iditarod lasts for days - this just felt like it did . ",
+    "answer": "negative",
+    "context": "the iditarod lasts for days - this just felt like it did . "
+  },
+  {
+    "query": "holden caulfield did it better . ",
+    "answer": "negative",
+    "context": "holden caulfield did it better . "
+  },
+  {
+    "query": "a delectable and intriguing thriller filled with surprises , read my lips is an original . ",
+    "answer": "positive",
+    "context": "a delectable and intriguing thriller filled with surprises , read my lips is an original . "
+  },
+  {
+    "query": "seldom has a movie so closely matched the spirit of a man and his work . ",
+    "answer": "positive",
+    "context": "seldom has a movie so closely matched the spirit of a man and his work . "
+  },
+  {
+    "query": "nicks , seemingly uncertain what 's going to make people laugh , runs the gamut from stale parody to raunchy sex gags to formula romantic comedy . ",
+    "answer": "negative",
+    "context": "nicks , seemingly uncertain what 's going to make people laugh , runs the gamut from stale parody to raunchy sex gags to formula romantic comedy . "
+  },
+  {
+    "query": "the action switches between past and present , but the material link is too tenuous to anchor the emotional connections that purport to span a 125-year divide . ",
+    "answer": "negative",
+    "context": "the action switches between past and present , but the material link is too tenuous to anchor the emotional connections that purport to span a 125-year divide . "
+  },
+  {
+    "query": "it 's an offbeat treat that pokes fun at the democratic exercise while also examining its significance for those who take part . ",
+    "answer": "positive",
+    "context": "it 's an offbeat treat that pokes fun at the democratic exercise while also examining its significance for those who take part . "
+  },
+  {
+    "query": "it 's a cookie-cutter movie , a cut-and-paste job . ",
+    "answer": "negative",
+    "context": "it 's a cookie-cutter movie , a cut-and-paste job . "
+  },
+  {
+    "query": "i had to look away - this was god awful . ",
+    "answer": "negative",
+    "context": "i had to look away - this was god awful . "
+  },
+  {
+    "query": "thanks to scott 's charismatic roger and eisenberg 's sweet nephew , roger dodger is one of the most compelling variations on in the company of men . ",
+    "answer": "positive",
+    "context": "thanks to scott 's charismatic roger and eisenberg 's sweet nephew , roger dodger is one of the most compelling variations on in the company of men . "
+  },
+  {
+    "query": "... designed to provide a mix of smiles and tears , `` crossroads '' instead provokes a handful of unintentional howlers and numerous yawns . ",
+    "answer": "negative",
+    "context": "... designed to provide a mix of smiles and tears , `` crossroads '' instead provokes a handful of unintentional howlers and numerous yawns . "
+  },
+  {
+    "query": "a gorgeous , witty , seductive movie . ",
+    "answer": "positive",
+    "context": "a gorgeous , witty , seductive movie . "
+  },
+  {
+    "query": "if the movie succeeds in instilling a wary sense of ` there but for the grace of god , ' it is far too self-conscious to draw you deeply into its world . ",
+    "answer": "negative",
+    "context": "if the movie succeeds in instilling a wary sense of ` there but for the grace of god , ' it is far too self-conscious to draw you deeply into its world . "
+  },
+  {
+    "query": "it does n't believe in itself , it has no sense of humor ... it 's just plain bored . ",
+    "answer": "negative",
+    "context": "it does n't believe in itself , it has no sense of humor ... it 's just plain bored . "
+  },
+  {
+    "query": "a sequence of ridiculous shoot - 'em - up scenes . ",
+    "answer": "negative",
+    "context": "a sequence of ridiculous shoot - 'em - up scenes . "
+  },
+  {
+    "query": "the weight of the piece , the unerring professionalism of the chilly production , and the fascination embedded in the lurid topic prove recommendation enough . ",
+    "answer": "positive",
+    "context": "the weight of the piece , the unerring professionalism of the chilly production , and the fascination embedded in the lurid topic prove recommendation enough . "
+  },
+  {
+    "query": "( w ) hile long on amiable monkeys and worthy environmentalism , jane goodall 's wild chimpanzees is short on the thrills the oversize medium demands . ",
+    "answer": "negative",
+    "context": "( w ) hile long on amiable monkeys and worthy environmentalism , jane goodall 's wild chimpanzees is short on the thrills the oversize medium demands . "
+  },
+  {
+    "query": "as surreal as a dream and as detailed as a photograph , as visually dexterous as it is at times imaginatively overwhelming . ",
+    "answer": "positive",
+    "context": "as surreal as a dream and as detailed as a photograph , as visually dexterous as it is at times imaginatively overwhelming . "
+  },
+  {
+    "query": "escaping the studio , piccoli is warmly affecting and so is this adroitly minimalist movie . ",
+    "answer": "positive",
+    "context": "escaping the studio , piccoli is warmly affecting and so is this adroitly minimalist movie . "
+  },
+  {
+    "query": "there 's ... tremendous energy from the cast , a sense of playfulness and excitement that seems appropriate . ",
+    "answer": "positive",
+    "context": "there 's ... tremendous energy from the cast , a sense of playfulness and excitement that seems appropriate . "
+  },
+  {
+    "query": "this illuminating documentary transcends our preconceived vision of the holy land and its inhabitants , revealing the human complexities beneath . ",
+    "answer": "positive",
+    "context": "this illuminating documentary transcends our preconceived vision of the holy land and its inhabitants , revealing the human complexities beneath . "
+  },
+  {
+    "query": "the subtle strength of `` elling '' is that it never loses touch with the reality of the grim situation . ",
+    "answer": "positive",
+    "context": "the subtle strength of `` elling '' is that it never loses touch with the reality of the grim situation . "
+  },
+  {
+    "query": "holm ... embodies the character with an effortlessly regal charisma . ",
+    "answer": "positive",
+    "context": "holm ... embodies the character with an effortlessly regal charisma . "
+  },
+  {
+    "query": "the title not only describes its main characters , but the lazy people behind the camera as well . ",
+    "answer": "negative",
+    "context": "the title not only describes its main characters , but the lazy people behind the camera as well . "
+  },
+  {
+    "query": "it offers little beyond the momentary joys of pretty and weightless intellectual entertainment . ",
+    "answer": "negative",
+    "context": "it offers little beyond the momentary joys of pretty and weightless intellectual entertainment . "
+  },
+  {
+    "query": "a synthesis of cliches and absurdities that seems positively decadent in its cinematic flash and emptiness . ",
+    "answer": "negative",
+    "context": "a synthesis of cliches and absurdities that seems positively decadent in its cinematic flash and emptiness . "
+  },
+  {
+    "query": "a subtle and well-crafted ( for the most part ) chiller . ",
+    "answer": "positive",
+    "context": "a subtle and well-crafted ( for the most part ) chiller . "
+  },
+  {
+    "query": "has a lot of the virtues of eastwood at his best . ",
+    "answer": "positive",
+    "context": "has a lot of the virtues of eastwood at his best . "
+  },
+  {
+    "query": "it 's hampered by a lifetime-channel kind of plot and a lead actress who is out of her depth . ",
+    "answer": "negative",
+    "context": "it 's hampered by a lifetime-channel kind of plot and a lead actress who is out of her depth . "
+  },
+  {
+    "query": "it feels like an after-school special gussied up with some fancy special effects , and watching its rote plot points connect is about as exciting as gazing at an egg timer for 93 minutes . ",
+    "answer": "negative",
+    "context": "it feels like an after-school special gussied up with some fancy special effects , and watching its rote plot points connect is about as exciting as gazing at an egg timer for 93 minutes . "
+  },
+  {
+    "query": "for the most part , director anne-sophie birot 's first feature is a sensitive , extraordinarily well-acted drama . ",
+    "answer": "positive",
+    "context": "for the most part , director anne-sophie birot 's first feature is a sensitive , extraordinarily well-acted drama . "
+  },
+  {
+    "query": "mr. tsai is a very original artist in his medium , and what time is it there ? ",
+    "answer": "positive",
+    "context": "mr. tsai is a very original artist in his medium , and what time is it there ? "
+  },
+  {
+    "query": "sade is an engaging look at the controversial eponymous and fiercely atheistic hero . ",
+    "answer": "positive",
+    "context": "sade is an engaging look at the controversial eponymous and fiercely atheistic hero . "
+  },
+  {
+    "query": "so devoid of any kind of intelligible story that it makes films like xxx and collateral damage seem like thoughtful treatises ",
+    "answer": "negative",
+    "context": "so devoid of any kind of intelligible story that it makes films like xxx and collateral damage seem like thoughtful treatises "
+  },
+  {
+    "query": "a tender , heartfelt family drama . ",
+    "answer": "positive",
+    "context": "a tender , heartfelt family drama . "
+  },
+  {
+    "query": "... a hollow joke told by a cinematic gymnast having too much fun embellishing the misanthropic tale to actually engage it . ",
+    "answer": "negative",
+    "context": "... a hollow joke told by a cinematic gymnast having too much fun embellishing the misanthropic tale to actually engage it . "
+  },
+  {
+    "query": "the cold turkey would 've been a far better title . ",
+    "answer": "negative",
+    "context": "the cold turkey would 've been a far better title . "
+  },
+  {
+    "query": "manages to be both repulsively sadistic and mundane . ",
+    "answer": "negative",
+    "context": "manages to be both repulsively sadistic and mundane . "
+  },
+  {
+    "query": "it 's just disappointingly superficial -- a movie that has all the elements necessary to be a fascinating , involving character study , but never does more than scratch the surface . ",
+    "answer": "negative",
+    "context": "it 's just disappointingly superficial -- a movie that has all the elements necessary to be a fascinating , involving character study , but never does more than scratch the surface . "
+  },
+  {
+    "query": "this is a story of two misfits who do n't stand a chance alone , but together they are magnificent . ",
+    "answer": "positive",
+    "context": "this is a story of two misfits who do n't stand a chance alone , but together they are magnificent . "
+  },
+  {
+    "query": "schaeffer has to find some hook on which to hang his persistently useless movies , and it might as well be the resuscitation of the middle-aged character . ",
+    "answer": "negative",
+    "context": "schaeffer has to find some hook on which to hang his persistently useless movies , and it might as well be the resuscitation of the middle-aged character . "
+  },
+  {
+    "query": "the primitive force of this film seems to bubble up from the vast collective memory of the combatants . ",
+    "answer": "positive",
+    "context": "the primitive force of this film seems to bubble up from the vast collective memory of the combatants . "
+  },
+  {
+    "query": "on this tricky topic , tadpole is very much a step in the right direction , with its blend of frankness , civility and compassion . ",
+    "answer": "positive",
+    "context": "on this tricky topic , tadpole is very much a step in the right direction , with its blend of frankness , civility and compassion . "
+  },
+  {
+    "query": "the script kicks in , and mr. hartley 's distended pace and foot-dragging rhythms follow . ",
+    "answer": "negative",
+    "context": "the script kicks in , and mr. hartley 's distended pace and foot-dragging rhythms follow . "
+  },
+  {
+    "query": "you wonder why enough was n't just a music video rather than a full-length movie . ",
+    "answer": "negative",
+    "context": "you wonder why enough was n't just a music video rather than a full-length movie . "
+  },
+  {
+    "query": "if you 're hard up for raunchy college humor , this is your ticket right here . ",
+    "answer": "positive",
+    "context": "if you 're hard up for raunchy college humor , this is your ticket right here . "
+  },
+  {
+    "query": "a fast , funny , highly enjoyable movie . ",
+    "answer": "positive",
+    "context": "a fast , funny , highly enjoyable movie . "
+  },
+  {
+    "query": "good old-fashioned slash-and-hack is back ! ",
+    "answer": "positive",
+    "context": "good old-fashioned slash-and-hack is back ! "
+  },
+  {
+    "query": "this one is definitely one to skip , even for horror movie fanatics . ",
+    "answer": "negative",
+    "context": "this one is definitely one to skip , even for horror movie fanatics . "
+  },
+  {
+    "query": "for all its impressive craftsmanship , and despite an overbearing series of third-act crescendos , lily chou-chou never really builds up a head of emotional steam . ",
+    "answer": "negative",
+    "context": "for all its impressive craftsmanship , and despite an overbearing series of third-act crescendos , lily chou-chou never really builds up a head of emotional steam . "
+  },
+  {
+    "query": "exquisitely nuanced in mood tics and dialogue , this chamber drama is superbly acted by the deeply appealing veteran bouquet and the chilling but quite human berling . ",
+    "answer": "positive",
+    "context": "exquisitely nuanced in mood tics and dialogue , this chamber drama is superbly acted by the deeply appealing veteran bouquet and the chilling but quite human berling . "
+  },
+  {
+    "query": "uses high comedy to evoke surprising poignance . ",
+    "answer": "positive",
+    "context": "uses high comedy to evoke surprising poignance . "
+  },
+  {
+    "query": "one of creepiest , scariest movies to come along in a long , long time , easily rivaling blair witch or the others . ",
+    "answer": "positive",
+    "context": "one of creepiest , scariest movies to come along in a long , long time , easily rivaling blair witch or the others . "
+  },
+  {
+    "query": "a string of rehashed sight gags based in insipid vulgarity . ",
+    "answer": "negative",
+    "context": "a string of rehashed sight gags based in insipid vulgarity . "
+  },
+  {
+    "query": "among the year 's most intriguing explorations of alientation . ",
+    "answer": "positive",
+    "context": "among the year 's most intriguing explorations of alientation . "
+  },
+  {
+    "query": "the movie fails to live up to the sum of its parts . ",
+    "answer": "negative",
+    "context": "the movie fails to live up to the sum of its parts . "
+  },
+  {
+    "query": "the son 's room is a triumph of gentility that earns its moments of pathos . ",
+    "answer": "positive",
+    "context": "the son 's room is a triumph of gentility that earns its moments of pathos . "
+  },
+  {
+    "query": "there is nothing outstanding about this film , but it is good enough and will likely be appreciated most by sailors and folks who know their way around a submarine . ",
+    "answer": "positive",
+    "context": "there is nothing outstanding about this film , but it is good enough and will likely be appreciated most by sailors and folks who know their way around a submarine . "
+  },
+  {
+    "query": "this is a train wreck of an action film -- a stupefying attempt by the filmmakers to force-feed james bond into the mindless xxx mold and throw 40 years of cinematic history down the toilet in favor of bright flashes and loud bangs . ",
+    "answer": "negative",
+    "context": "this is a train wreck of an action film -- a stupefying attempt by the filmmakers to force-feed james bond into the mindless xxx mold and throw 40 years of cinematic history down the toilet in favor of bright flashes and loud bangs . "
+  },
+  {
+    "query": "the draw ( for `` big bad love '' ) is a solid performance by arliss howard . ",
+    "answer": "positive",
+    "context": "the draw ( for `` big bad love '' ) is a solid performance by arliss howard . "
+  },
+  {
+    "query": "green might want to hang onto that ski mask , as robbery may be the only way to pay for his next project . ",
+    "answer": "negative",
+    "context": "green might want to hang onto that ski mask , as robbery may be the only way to pay for his next project . "
+  },
+  {
+    "query": "it 's one pussy-ass world when even killer-thrillers revolve around group therapy sessions . ",
+    "answer": "negative",
+    "context": "it 's one pussy-ass world when even killer-thrillers revolve around group therapy sessions . "
+  },
+  {
+    "query": "though it 's become almost redundant to say so , major kudos go to leigh for actually casting people who look working-class . ",
+    "answer": "positive",
+    "context": "though it 's become almost redundant to say so , major kudos go to leigh for actually casting people who look working-class . "
+  },
+  {
+    "query": "the band 's courage in the face of official repression is inspiring , especially for aging hippies ( this one included ) . ",
+    "answer": "positive",
+    "context": "the band 's courage in the face of official repression is inspiring , especially for aging hippies ( this one included ) . "
+  },
+  {
+    "query": "the movie achieves as great an impact by keeping these thoughts hidden as ... ( quills ) did by showing them . ",
+    "answer": "positive",
+    "context": "the movie achieves as great an impact by keeping these thoughts hidden as ... ( quills ) did by showing them . "
+  },
+  {
+    "query": "the film flat lines when it should peak and is more missed opportunity and trifle than dark , decadent truffle . ",
+    "answer": "negative",
+    "context": "the film flat lines when it should peak and is more missed opportunity and trifle than dark , decadent truffle . "
+  },
+  {
+    "query": "jaglom ... put ( s ) the audience in the privileged position of eavesdropping on his characters ",
+    "answer": "positive",
+    "context": "jaglom ... put ( s ) the audience in the privileged position of eavesdropping on his characters "
+  },
+  {
+    "query": "fresnadillo 's dark and jolting images have a way of plying into your subconscious like the nightmare you had a week ago that wo n't go away . ",
+    "answer": "positive",
+    "context": "fresnadillo 's dark and jolting images have a way of plying into your subconscious like the nightmare you had a week ago that wo n't go away . "
+  },
+  {
+    "query": "we know the plot 's a little crazy , but it held my interest from start to finish . ",
+    "answer": "positive",
+    "context": "we know the plot 's a little crazy , but it held my interest from start to finish . "
+  },
+  {
+    "query": "it 's a scattershot affair , but when it hits its mark it 's brilliant . ",
+    "answer": "positive",
+    "context": "it 's a scattershot affair , but when it hits its mark it 's brilliant . "
+  },
+  {
+    "query": "hardly a masterpiece , but it introduces viewers to a good charitable enterprise and some interesting real people . ",
+    "answer": "positive",
+    "context": "hardly a masterpiece , but it introduces viewers to a good charitable enterprise and some interesting real people . "
+  },
+  {
+    "query": "you wo n't like roger , but you will quickly recognize him . ",
+    "answer": "negative",
+    "context": "you wo n't like roger , but you will quickly recognize him . "
+  },
+  {
+    "query": "if steven soderbergh 's ` solaris ' is a failure it is a glorious failure . ",
+    "answer": "positive",
+    "context": "if steven soderbergh 's ` solaris ' is a failure it is a glorious failure . "
+  },
+  {
+    "query": "byler reveals his characters in a way that intrigues and even fascinates us , and he never reduces the situation to simple melodrama . ",
+    "answer": "positive",
+    "context": "byler reveals his characters in a way that intrigues and even fascinates us , and he never reduces the situation to simple melodrama . "
+  },
+  {
+    "query": "this riveting world war ii moral suspense story deals with the shadow side of american culture : racial prejudice in its ugly and diverse forms . ",
+    "answer": "negative",
+    "context": "this riveting world war ii moral suspense story deals with the shadow side of american culture : racial prejudice in its ugly and diverse forms . "
+  },
+  {
+    "query": "it 's difficult to imagine the process that produced such a script , but here 's guessing that spray cheese and underarm noises played a crucial role . ",
+    "answer": "negative",
+    "context": "it 's difficult to imagine the process that produced such a script , but here 's guessing that spray cheese and underarm noises played a crucial role . "
+  },
+  {
+    "query": "no sophomore slump for director sam mendes , who segues from oscar winner to oscar-winning potential with a smooth sleight of hand . ",
+    "answer": "positive",
+    "context": "no sophomore slump for director sam mendes , who segues from oscar winner to oscar-winning potential with a smooth sleight of hand . "
+  },
+  {
+    "query": "on the whole , the movie lacks wit , feeling and believability to compensate for its incessant coarseness and banality . ",
+    "answer": "negative",
+    "context": "on the whole , the movie lacks wit , feeling and believability to compensate for its incessant coarseness and banality . "
+  },
+  {
+    "query": "why make a documentary about these marginal historical figures ? ",
+    "answer": "negative",
+    "context": "why make a documentary about these marginal historical figures ? "
+  },
+  {
+    "query": "neither parker nor donovan is a typical romantic lead , but they bring a fresh , quirky charm to the formula . ",
+    "answer": "positive",
+    "context": "neither parker nor donovan is a typical romantic lead , but they bring a fresh , quirky charm to the formula . "
+  },
+  {
+    "query": "his last movie was poetically romantic and full of indelible images , but his latest has nothing going for it . ",
+    "answer": "negative",
+    "context": "his last movie was poetically romantic and full of indelible images , but his latest has nothing going for it . "
+  },
+  {
+    "query": "does paint some memorable images ... , but makhmalbaf keeps her distance from the characters ",
+    "answer": "positive",
+    "context": "does paint some memorable images ... , but makhmalbaf keeps her distance from the characters "
+  },
+  {
+    "query": "a gripping movie , played with performances that are all understated and touching . ",
+    "answer": "positive",
+    "context": "a gripping movie , played with performances that are all understated and touching . "
+  },
+  {
+    "query": "it 's one of those baseball pictures where the hero is stoic , the wife is patient , the kids are as cute as all get-out and the odds against success are long enough to intimidate , but short enough to make a dream seem possible . ",
+    "answer": "positive",
+    "context": "it 's one of those baseball pictures where the hero is stoic , the wife is patient , the kids are as cute as all get-out and the odds against success are long enough to intimidate , but short enough to make a dream seem possible . "
+  },
+  {
+    "query": "combining quick-cut editing and a blaring heavy metal much of the time , beck seems to be under the illusion that he 's shooting the latest system of a down video . ",
+    "answer": "negative",
+    "context": "combining quick-cut editing and a blaring heavy metal much of the time , beck seems to be under the illusion that he 's shooting the latest system of a down video . "
+  },
+  {
+    "query": "the movie 's relatively simple plot and uncomplicated morality play well with the affable cast . ",
+    "answer": "positive",
+    "context": "the movie 's relatively simple plot and uncomplicated morality play well with the affable cast . "
+  },
+  {
+    "query": "what the director ca n't do is make either of val kilmer 's two personas interesting or worth caring about . ",
+    "answer": "negative",
+    "context": "what the director ca n't do is make either of val kilmer 's two personas interesting or worth caring about . "
+  },
+  {
+    "query": "too often , the viewer is n't reacting to humor so much as they are wincing back in repugnance . ",
+    "answer": "negative",
+    "context": "too often , the viewer is n't reacting to humor so much as they are wincing back in repugnance . "
+  },
+  {
+    "query": "it 's great escapist fun that recreates a place and time that will never happen again . ",
+    "answer": "positive",
+    "context": "it 's great escapist fun that recreates a place and time that will never happen again . "
+  },
+  {
+    "query": "scores no points for originality , wit , or intelligence . ",
+    "answer": "negative",
+    "context": "scores no points for originality , wit , or intelligence . "
+  },
+  {
+    "query": "there is n't nearly enough fun here , despite the presence of some appealing ingredients . ",
+    "answer": "negative",
+    "context": "there is n't nearly enough fun here , despite the presence of some appealing ingredients . "
+  },
+  {
+    "query": "hilariously inept and ridiculous . ",
+    "answer": "positive",
+    "context": "hilariously inept and ridiculous . "
+  },
+  {
+    "query": "this movie is maddening . ",
+    "answer": "negative",
+    "context": "this movie is maddening . "
+  },
+  {
+    "query": "it haunts you , you ca n't forget it , you admire its conception and are able to resolve some of the confusions you had while watching it . ",
+    "answer": "positive",
+    "context": "it haunts you , you ca n't forget it , you admire its conception and are able to resolve some of the confusions you had while watching it . "
+  },
+  {
+    "query": "sam mendes has become valedictorian at the school for soft landings and easy ways out . ",
+    "answer": "negative",
+    "context": "sam mendes has become valedictorian at the school for soft landings and easy ways out . "
+  },
+  {
+    "query": "one of the smartest takes on singles culture i 've seen in a long time . ",
+    "answer": "positive",
+    "context": "one of the smartest takes on singles culture i 've seen in a long time . "
+  },
+  {
+    "query": "moody , heartbreaking , and filmed in a natural , unforced style that makes its characters seem entirely convincing even when its script is not . ",
+    "answer": "positive",
+    "context": "moody , heartbreaking , and filmed in a natural , unforced style that makes its characters seem entirely convincing even when its script is not . "
+  },
+  {
+    "query": "every nanosecond of the the new guy reminds you that you could be doing something else far more pleasurable . ",
+    "answer": "negative",
+    "context": "every nanosecond of the the new guy reminds you that you could be doing something else far more pleasurable . "
+  },
+  {
+    "query": "comes ... uncomfortably close to coasting in the treads of the bicycle thief . ",
+    "answer": "negative",
+    "context": "comes ... uncomfortably close to coasting in the treads of the bicycle thief . "
+  },
+  {
+    "query": "warm water under a red bridge is a quirky and poignant japanese film that explores the fascinating connections between women , water , nature , and sexuality . ",
+    "answer": "positive",
+    "context": "warm water under a red bridge is a quirky and poignant japanese film that explores the fascinating connections between women , water , nature , and sexuality . "
+  },
+  {
+    "query": "it seems to me the film is about the art of ripping people off without ever letting them consciously know you have done so ",
+    "answer": "negative",
+    "context": "it seems to me the film is about the art of ripping people off without ever letting them consciously know you have done so "
+  },
+  {
+    "query": "old-form moviemaking at its best . ",
+    "answer": "positive",
+    "context": "old-form moviemaking at its best . "
+  },
+  {
+    "query": "turns potentially forgettable formula into something strangely diverting . ",
+    "answer": "positive",
+    "context": "turns potentially forgettable formula into something strangely diverting . "
+  },
+  {
+    "query": "( lawrence bounces ) all over the stage , dancing , running , sweating , mopping his face and generally displaying the wacky talent that brought him fame in the first place . ",
+    "answer": "positive",
+    "context": "( lawrence bounces ) all over the stage , dancing , running , sweating , mopping his face and generally displaying the wacky talent that brought him fame in the first place . "
+  },
+  {
+    "query": "a movie that reminds us of just how exciting and satisfying the fantasy cinema can be when it 's approached with imagination and flair . ",
+    "answer": "positive",
+    "context": "a movie that reminds us of just how exciting and satisfying the fantasy cinema can be when it 's approached with imagination and flair . "
+  },
+  {
+    "query": "confirms the nagging suspicion that ethan hawke would be even worse behind the camera than he is in front of it . ",
+    "answer": "negative",
+    "context": "confirms the nagging suspicion that ethan hawke would be even worse behind the camera than he is in front of it . "
+  },
+  {
+    "query": "in the end , we are left with something like two ships passing in the night rather than any insights into gay love , chinese society or the price one pays for being dishonest . ",
+    "answer": "negative",
+    "context": "in the end , we are left with something like two ships passing in the night rather than any insights into gay love , chinese society or the price one pays for being dishonest . "
+  },
+  {
+    "query": "montias ... pumps a lot of energy into his nicely nuanced narrative and surrounds himself with a cast of quirky -- but not stereotyped -- street characters . ",
+    "answer": "positive",
+    "context": "montias ... pumps a lot of energy into his nicely nuanced narrative and surrounds himself with a cast of quirky -- but not stereotyped -- street characters . "
+  },
+  {
+    "query": "it provides the grand , intelligent entertainment of a superior cast playing smart people amid a compelling plot . ",
+    "answer": "positive",
+    "context": "it provides the grand , intelligent entertainment of a superior cast playing smart people amid a compelling plot . "
+  },
+  {
+    "query": "suffers from the lack of a compelling or comprehensible narrative . ",
+    "answer": "negative",
+    "context": "suffers from the lack of a compelling or comprehensible narrative . "
+  },
+  {
+    "query": "in execution , this clever idea is far less funny than the original , killers from space . ",
+    "answer": "negative",
+    "context": "in execution , this clever idea is far less funny than the original , killers from space . "
+  },
+  {
+    "query": "scooby dooby doo / and shaggy too / you both look and sound great . ",
+    "answer": "positive",
+    "context": "scooby dooby doo / and shaggy too / you both look and sound great . "
+  },
+  {
+    "query": "the tale of tok ( andy lau ) , a sleek sociopath on the trail of o ( takashi sorimachi ) , the most legendary of asian hitmen , is too scattershot to take hold . ",
+    "answer": "negative",
+    "context": "the tale of tok ( andy lau ) , a sleek sociopath on the trail of o ( takashi sorimachi ) , the most legendary of asian hitmen , is too scattershot to take hold . "
+  },
+  {
+    "query": "it all drags on so interminably it 's like watching a miserable relationship unfold in real time . ",
+    "answer": "negative",
+    "context": "it all drags on so interminably it 's like watching a miserable relationship unfold in real time . "
+  },
+  {
+    "query": "pumpkin means to be an outrageous dark satire on fraternity life , but its ambitions far exceed the abilities of writer adam larson broder and his co-director , tony r. abrams , in their feature debut . ",
+    "answer": "negative",
+    "context": "pumpkin means to be an outrageous dark satire on fraternity life , but its ambitions far exceed the abilities of writer adam larson broder and his co-director , tony r. abrams , in their feature debut . "
+  },
+  {
+    "query": "looks and feels like a project better suited for the small screen . ",
+    "answer": "negative",
+    "context": "looks and feels like a project better suited for the small screen . "
+  },
+  {
+    "query": "forced , familiar and thoroughly condescending . ",
+    "answer": "negative",
+    "context": "forced , familiar and thoroughly condescending . "
+  },
+  {
+    "query": "that is a compliment to kuras and miller . ",
+    "answer": "positive",
+    "context": "that is a compliment to kuras and miller . "
+  },
+  {
+    "query": "it 's not the ultimate depression-era gangster movie . ",
+    "answer": "negative",
+    "context": "it 's not the ultimate depression-era gangster movie . "
+  },
+  {
+    "query": "sacrifices the value of its wealth of archival foot-age with its less-than-objective stance . ",
+    "answer": "negative",
+    "context": "sacrifices the value of its wealth of archival foot-age with its less-than-objective stance . "
+  },
+  {
+    "query": "the character of zigzag is not sufficiently developed to support a film constructed around him . ",
+    "answer": "negative",
+    "context": "the character of zigzag is not sufficiently developed to support a film constructed around him . "
+  },
+  {
+    "query": "what better message than ` love thyself ' could young women of any size receive ? ",
+    "answer": "positive",
+    "context": "what better message than ` love thyself ' could young women of any size receive ? "
+  },
+  {
+    "query": "a solid film ... but more conscientious than it is truly stirring . ",
+    "answer": "positive",
+    "context": "a solid film ... but more conscientious than it is truly stirring . "
+  },
+  {
+    "query": "while ( hill ) has learned new tricks , the tricks alone are not enough to salvage this lifeless boxing film . ",
+    "answer": "negative",
+    "context": "while ( hill ) has learned new tricks , the tricks alone are not enough to salvage this lifeless boxing film . "
+  },
+  {
+    "query": "the best that can be said about the work here of scottish director ritchie ... is that he obviously does n't have his heart in it . ",
+    "answer": "negative",
+    "context": "the best that can be said about the work here of scottish director ritchie ... is that he obviously does n't have his heart in it . "
+  },
+  {
+    "query": "about a manga-like heroine who fights back at her abusers , it 's energetic and satisfying if not deep and psychological . ",
+    "answer": "positive",
+    "context": "about a manga-like heroine who fights back at her abusers , it 's energetic and satisfying if not deep and psychological . "
+  },
+  {
+    "query": "the talented and clever robert rodriguez perhaps put a little too much heart into his first film and did n't reserve enough for his second . ",
+    "answer": "negative",
+    "context": "the talented and clever robert rodriguez perhaps put a little too much heart into his first film and did n't reserve enough for his second . "
+  },
+  {
+    "query": "feels too formulaic and too familiar to produce the transgressive thrills of early underground work . ",
+    "answer": "negative",
+    "context": "feels too formulaic and too familiar to produce the transgressive thrills of early underground work . "
+  },
+  {
+    "query": "the volatile dynamics of female friendship is the subject of this unhurried , low-key film that is so off-hollywood that it seems positively french in its rhythms and resonance . ",
+    "answer": "positive",
+    "context": "the volatile dynamics of female friendship is the subject of this unhurried , low-key film that is so off-hollywood that it seems positively french in its rhythms and resonance . "
+  }
+]

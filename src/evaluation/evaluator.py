@@ -1,5 +1,5 @@
 import time
-from typing import Dict, Iterable, List, Tuple
+from typing import Dict, Iterable, List, Tuple, Optional
 
 from .metrics import (
     accuracy,
@@ -23,6 +23,7 @@ class Evaluator:
         contexts: Iterable[str],
         prompts: Iterable[str],
         latencies: Iterable[float],
+        extra_metrics: Optional[Dict[str, object]] = None,
     ) -> Dict[str, object]:
         predictions = list(predictions)
         references = list(references)
@@ -46,6 +47,8 @@ class Evaluator:
         metrics["latency_ms"] = sum(latencies) * 1000.0 / len(latencies) if latencies else 0.0
         token_stats = token_usage(predictions, prompts)
         metrics.update(token_stats)
+        if extra_metrics:
+            metrics.update(extra_metrics)
         return metrics
 
     def timed_call(self, function, *args, **kwargs) -> Tuple[str, float]:
